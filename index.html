@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanessagroovellstudio - Stunning Dance Videos for Music Promotion</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles for a sleek, dark aesthetic */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #121212; /* Deep dark background */
+            color: #E0E0E0; /* Light text */
+        }
+        .text-neon {
+            color: #FF00FF; /* Bright neon pink */
+            text-shadow: 0 0 5px #FF00FF, 0 0 10px #FF00FF;
+        }
+        .bg-gradient-neon {
+            background: linear-gradient(90deg, #FF00FF 0%, #00FFFF 100%);
+        }
+        .btn-primary {
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            box-shadow: 0 0 15px #00FFFF;
+            transform: translateY(-2px);
+        }
+        .card-bg {
+            background-color: #1E1E1E;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-bg:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 255, 255, 0.2);
+        }
+        /* Style for the logo text to look dynamic */
+        .logo-text {
+            font-weight: 900;
+            letter-spacing: -1px;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-[#121212] bg-opacity-95 shadow-lg backdrop-blur-sm">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="logo">
+                <a href="#home" class="text-3xl font-extrabold text-white logo-text">
+                    <span class="text-neon">V</span>anessa<span class="text-neon">G</span>roove<span class="text-neon">S</span>tudio
+                </a>
+            </div>
+            <div class="hidden md:flex space-x-8 text-lg">
+                <a href="#services" class="hover:text-neon transition duration-200">Services</a>
+                <a href="#packages" class="hover:text-neon transition duration-200">Packages</a>
+                <a href="#contact" class="hover:text-neon transition duration-200">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden focus:outline-none">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#121212] pb-4">
+            <a href="#services" class="block py-2 px-6 text-lg hover:text-neon border-t border-gray-800" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Services</a>
+            <a href="#packages" class="block py-2 px-6 text-lg hover:text-neon border-t border-gray-800" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Packages</a>
+            <a href="#contact" class="block py-2 px-6 text-lg hover:text-neon border-y border-gray-800" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="relative overflow-hidden pt-16 md:pt-32 pb-16 md:pb-40">
+            <!-- Background gradient/blur effect -->
+            <div class="absolute inset-0 z-0 opacity-20" style="background: radial-gradient(circle at 70% 30%, #FF00FF, transparent 50%), radial-gradient(circle at 30% 70%, #00FFFF, transparent 50%);"></div>
+
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+                <h1 class="text-5xl sm:text-7xl lg:text-8xl font-extrabold leading-tight mb-4 tracking-tighter">
+                    <span class="text-white">Music Promotion</span> <br class="hidden sm:inline"> <span class="text-neon">That Moves.</span>
+                </h1>
+                <p class="text-xl sm:text-2xl text-gray-400 mb-8 max-w-3xl mx-auto">
+                    We are **Vanessagroovellstudio**—crafting stunning, viral-ready dance videos that amplify your sound and captivate your audience.
+                </p>
+                <a href="#packages" class="inline-block px-10 py-4 text-lg font-bold text-black bg-gradient-neon rounded-full shadow-2xl btn-primary">
+                    See Our Packages
+                </a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 md:py-28 bg-[#0a0a0a]">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-16">
+                    The <span class="text-neon">Impact</span> We Create
+                </h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div class="card-bg p-8 rounded-xl border border-gray-800">
+                        <svg class="w-10 h-10 text-neon mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.26a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <h3 class="text-2xl font-semibold mb-3 text-white">Visual Storytelling</h3>
+                        <p class="text-gray-400">We don't just dance; we translate your music's emotion and rhythm into powerful, engaging choreography that grabs attention instantly.</p>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="card-bg p-8 rounded-xl border border-gray-800">
+                        <svg class="w-10 h-10 text-neon mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <h3 class="text-2xl font-semibold mb-3 text-white">Viral Velocity</h3>
+                        <p class="text-gray-400">Specializing in short-form video formats (TikTok, Reels), we create content designed to be shared, re-created, and trend worldwide.</p>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="card-bg p-8 rounded-xl border border-gray-800">
+                        <svg class="w-10 h-10 text-neon mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v14c-1.39.73-3.1.6-4-.4-1-.9-3-.4-4 .4-1.1.9-3.2.36-4-.4V19z"></path></svg>
+                        <h3 class="text-2xl font-semibold mb-3 text-white">Authentic Connection</h3>
+                        <p class="text-gray-400">Our dance style is authentic to the underground scene, ensuring your promo video connects deeply with DJs, producers, and serious music lovers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Packages/Pricing Section -->
+        <section id="packages" class="py-20 md:py-28">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-16">
+                    Our <span class="text-neon">Promotion</span> Packages
+                </h2>
+
+                <div class="grid lg:grid-cols-4 gap-8">
+                    <!-- Package 1: Groove Starter -->
+                    <div class="card-bg p-8 rounded-xl shadow-lg border border-gray-700 flex flex-col justify-between">
+                        <div>
+                            <p class="text-sm font-semibold text-neon uppercase mb-2">The Essentials</p>
+                            <h3 class="text-3xl font-bold mb-4 text-white">Groove Starter</h3>
+                            <p class="text-5xl font-extrabold text-white mb-6">$250</p>
+                            <ul class="space-y-3 text-gray-400 mb-8">
+                                <li class="flex items-center"><span class="text-neon mr-2">&#10003;</span> 1 Professional Dancer</li>
+                                <li class="flex items-center"><span class="text-neon mr-2">&#10003;</span> 1 Short-form Video (30-60 sec)</li>
+                                <li class="flex items-center"><span class="text-neon mr-2">&#10003;</span> Basic Choreography</li>
+                                <li class="flex items-center"><span class="text-neon mr-2">&#10003;</span> Clean, Simple Edit</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" class="text-center w-full py-3 mt-4 font-semibold text-sm rounded-full border border-gray-600 hover:bg-gray-700 transition">Get Started</a>
+                    </div>
+
+                    <!-- Package 2: Studio Standard -->
+                    <div class="card-bg p-8 rounded-xl shadow-lg border border-gray-700 flex flex-col justify-between">
+                        <div>
+                            <p class="text-sm font-semibold text-neon uppercase mb-2">Maximum Exposure</p>
+                            <h3 class="text-3xl font-bold mb-4 text-white">Studio Standard</h3>
+                            <p class="text-5xl font-extrabold text-white mb-6">$480</p>
+                            <ul class="space-y-3 text-gray-400 mb-8">
+                                <li class="flex items-center"><span class="text-neon mr-2">&#10003;</span> 2 Professional Dancers</li>
+                                <li class="flex items-center"><span class="text-neon mr-2">&#10003;</span> 2 Unique Videos (vertical + horizontal)</li>
+                                <li class="flex items-center"><span class="text-neon mr-2">&#10003;</span> Custom Choreography</li>
+                                <li class="flex items-center"><span class="text-neon mr-2">&#10003;</span> Dynamic Editing & Color Grade</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" class="text-center w-full py-3 mt-4 font-semibold rounded-full bg-neon text-black bg-gradient-neon border border-transparent btn-primary">Select Package</a>
+                    </div>
+
+                    <!-- Package 3: Ultimate Viral -->
+                    <div class="card-bg p-8 rounded-xl shadow-lg border-2 border-neon flex flex-col justify-between">
+                        <div>
+                            <p class="text-sm font-semibold text-neon uppercase mb-2">Full Campaign</p>
+                            <h3 class="text-3xl font-bold mb-4 text-white">Ultimate Viral</h3>
+                            <p class="text-5xl font-extrabold text-white mb-6">$850</p>
+                            <ul class="space-y-3 text-gray-400 mb-8">
+                                <li class="flex items-center"><span class="text-neon mr-2">&#10003;</span> 3-4 Professional Dancers</li>
+                                <li class="flex items-center"><span class="text-neon mr-2">&#10003;</span> 4 Different Video Edits (Mix of vertical/long-form)</li>
+                                <li class="flex items-center"><span class="text-neon mr-2">&#10003;</span> Concept Development & Location Scouting</li>
+                                <li class="flex items-center"><span class="text-neon mr-2">&#10003;</span> Full Rights & Usage Included</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" class="text-center w-full py-3 mt-4 font-semibold rounded-full bg-gradient-neon text-black shadow-lg shadow-neon/50 btn-primary">Book Now</a>
+                    </div>
+
+                    <!-- Package 4: Dance Challenge (Specific Request) -->
+                    <div class="card-bg p-8 rounded-xl shadow-lg border border-gray-700 flex flex-col justify-between">
+                        <div>
+                            <p class="text-sm font-semibold text-cyan-400 uppercase mb-2">Trendsetter Special</p>
+                            <h3 class="text-3xl font-bold mb-4 text-white">Dance Challenge</h3>
+                            <p class="text-5xl font-extrabold text-white mb-6">$300</p>
+                            <ul class="space-y-3 text-gray-400 mb-8">
+                                <li class="flex items-center"><span class="text-cyan-400 mr-2">&#10003;</span> Creator-Ready 8-Count Choreography</li>
+                                <li class="flex items-center"><span class="text-cyan-400 mr-2">&#10003;</span> Instructional 'How-To' Video</li>
+                                <li class="flex items-center"><span class="text-cyan-400 mr-2">&#10003;</span> 1 Main Demonstration Video (15-30 sec)</li>
+                                <li class="flex items-center"><span class="text-cyan-400 mr-2">&#10003;</span> Clear Trend Strategy Notes</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" class="text-center w-full py-3 mt-4 font-semibold text-sm rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-black transition">Start A Trend</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action / Quote Section -->
+        <section class="py-20 md:py-28 bg-[#1E1E1E]">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-extrabold mb-4 text-white">
+                    Ready to turn your track into a visual <span class="text-neon">hit?</span>
+                </h2>
+                <p class="text-xl text-gray-400 mb-8 max-w-2xl mx-auto">
+                    Stop settling for static cover art. Let's create compelling dance content that gets your music discovered and shared across every platform.
+                </p>
+                <a href="#contact" class="inline-block px-8 py-3 text-lg font-bold text-black bg-gradient-neon rounded-full btn-primary">
+                    Let's Talk Project
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section id="contact" class="py-20 md:py-28">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-12">
+                    Connect With <span class="text-neon">Us</span>
+                </h2>
+                <div class="max-w-xl mx-auto card-bg p-8 md:p-10 rounded-xl shadow-2xl border border-gray-700">
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Your Name / Artist Name</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:ring-neon focus:border-neon text-white transition">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email Address</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:ring-neon focus:border-neon text-white transition">
+                        </div>
+                        <div>
+                            <label for="package" class="block text-sm font-medium text-gray-300 mb-2">Interested Package</label>
+                            <select id="package" name="package" class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:ring-neon focus:border-neon text-white transition">
+                                <option value="starter">Groove Starter ($250)</option>
+                                <option value="standard" selected>Studio Standard ($480)</option>
+                                <option value="viral">Ultimate Viral ($850)</option>
+                                <option value="challenge">Dance Challenge ($300)</option>
+                                <option value="custom">Custom Project</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-300 mb-2">Project Details</label>
+                            <textarea id="message" name="message" rows="4" required class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:ring-neon focus:border-neon text-white transition"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 text-lg font-bold text-black bg-gradient-neon rounded-lg btn-primary">
+                            Send Inquiry
+                        </button>
+                    </form>
+
+                    <!-- Message Box for feedback (replaces alert) -->
+                    <div id="message-box" class="hidden mt-6 p-4 rounded-lg text-center font-semibold" role="alert"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#0a0a0a] py-8 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-500">
+            <p>&copy; 2024 Vanessagroovellstudio. All rights reserved.</p>
+            <p class="text-sm mt-2">Crafting visual rhythm for the music industry.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Menu Toggle and Form Submission -->
+    <script>
+        // Smooth Scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Contact Form Submission Handler
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault(); // Stop the form from actually submitting
+            
+            const form = e.target;
+            const name = form.name.value;
+            const pkg = form.package.options[form.package.selectedIndex].text;
+            const messageBox = document.getElementById('message-box');
+
+            // Construct success message
+            const successMessage = `Thank you, ${name}! Your interest in the ${pkg} package has been noted. We will respond to your email shortly.`;
+            
+            // Display success message (Custom modal/box replaces alert())
+            messageBox.classList.remove('hidden');
+            messageBox.classList.remove('bg-red-500', 'text-white');
+            messageBox.classList.add('bg-green-600', 'text-white');
+            messageBox.textContent = successMessage;
+
+            // Clear the form after a simulated successful submission
+            form.reset();
+
+            // Hide the message after a few seconds
+            setTimeout(() => {
+                messageBox.classList.add('hidden');
+            }, 6000);
+        });
+    </script>
+</body>
+</html>
